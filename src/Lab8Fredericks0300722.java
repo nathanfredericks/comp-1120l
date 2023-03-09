@@ -45,10 +45,10 @@ public class Lab8Fredericks0300722 {
         String firstName = "Z";
         for (String name : names) {
             for (int j = 0; j < name.length(); j++) {
-                if (name.charAt(j) < firstName.charAt(j)) {
+                if (name.toLowerCase().charAt(j) < firstName.toLowerCase().charAt(j)) {
                     firstName = name;
                     break;
-                } else if (name.charAt(j) > firstName.charAt(j)) {
+                } else if (name.toLowerCase().charAt(j) > firstName.toLowerCase().charAt(j)) {
                     break;
                 }
             }
